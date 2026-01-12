@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "745197359012",
+    "project_id": "studio-5550252654-6d40c",
+    "storage_bucket": "studio-5550252654-6d40c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745197359012:android:26d65c75eb331a5b92bb31",
+        "android_client_info": {
+          "package_name": "com.anonymous.ecyclemobileapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeJEVoUcAH5imCzQHruDuju9XJjjhBco4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:745197359012:android:bcde5a3adf37997a92bb31",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBeJEVoUcAH5imCzQHruDuju9XJjjhBco4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
